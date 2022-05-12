@@ -1,10 +1,10 @@
 # Introduction:
 
-Training Buddy has the vision of connecting like-minded individuals with similar training interests and allowing them the opportunity to organise workouts together. Users will create a personalised profile that illustrates their training interests through activity statistics added to their profile (i.e. the experience level of the activities they partake in). Users will be able to find and connect with other users by filtered searches on attributes such as location and activity types. Users can make a buddy connection request to connect with a user with whom they would be interested in training. The system will allow users to schedule workouts and invite their “buddies” to join these workouts. On completion of a workout, all users who participated in the workout will be able to enrich their profile by logging the data from said workout.
+Training Buddy has the vision of connecting like-minded individuals with similar training interests and allowing them the opportunity to organise workouts together. Users will create a personalized profile that illustrates their training interests through activity statistics added to their profile (i.e. the experience level of the activities they partake in). Users will be able to find and connect with other users by filtered searches on attributes such as location and activity types. Users can make a buddy connection request to connect with a user with whom they would be interested in training. The system will allow users to schedule workouts and invite their “buddies” to join these workouts. On completion of a workout, all users who participated in the workout will be able to enrich their profile by logging the data from said workout.
 
 ## Vision and objectives:
 
-The system will be able to utilise user metrics and data to enrich their profile and provide useful buddy suggestions for them. It aims to provide a fun, social and usable platform for all levels of users. The system also aims to provide a means for users to organise and schedule their group workouts and keep track of their training logs. Training Buddy will prioritise creating an enjoyable, welcoming and non-toxic exercise environment.
+The system will be able to utilize user metrics and data to enrich their profile and provide useful buddy suggestions for them. It aims to provide a fun, social and usable platform for all levels of users. The system also aims to provide a means for users to organise and schedule their group workouts and keep track of their training logs. Training Buddy will priorities creating an enjoyable, welcoming and non-toxic exercise environment.
 
 ## Business need for application:
 
@@ -88,22 +88,22 @@ Users may very well be avid exercise enthusiasts or simply looking for somewhere
 # Trace-ability Matrix:
 
 Requirements
-R01 - A user must create a verified user profile. 
-R02 - A user must be able to select from multiple supported activities. 
-R03 - A user must be able to add and review activity-related statistics to find a suitable training buddy
-R04 - A user must be able to search and filter users based on statistics, activities, location, etc.
-R05 - A user must be able to connect with other users and group connections into activity pools relating to their activity interest. 
-R06 -  A user must be able to accept or reject another user’s connection request. 
-R07 - A user must be able to post to their connections when they want to work out, specify the activity details and allow a user to accept/reject an invitation. 
+* R01 - A user must create a verified user profile. 
+* R02 - A user must be able to select from multiple supported activities. 
+* R03 - A user must be able to add and review activity-related statistics to find a suitable training buddy
+* R04 - A user must be able to search and filter users based on statistics, activities, location, etc.
+* R05 - A user must be able to connect with other users and group connections into activity pools relating to their activity interest. 
+* R06 -  A user must be able to accept or reject another user’s connection request. 
+* R07 - A user must be able to post to their connections when they want to work out, specify the activity details and allow a user to accept/reject an invitation. 
 
 Use-Cases
-UC1 - Sign Up on the system 
-UC2 - Log into the system 
-UC3 - Add activities
-UC4 - Explore, Search and filter users
-UC5 - Request connection
-UC6 - Accept/Reject Request
-UC7 - Invite to workout
-UC8 - Rate/Review user
+* UC1 - Sign Up on the system 
+* UC2 - Log into the system 
+* UC3 - Add activities
+* UC4 - Explore, Search and filter users
+* UC5 - Request connection
+* UC6 - Accept/Reject Request
+* UC7 - Invite to workout
+* UC8 - Rate/Review user
 
 ![](https://drive.google.com/file/d/17S1Fxo44ty0tttQ2aSTkDCXeK5nBh-hf/view?usp=sharing)
