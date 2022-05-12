@@ -24,7 +24,7 @@ These goals outline our project's scope which will be worked towards using the A
 
 # Class Diagram:
 
-<img width="290" alt="Screenshot 2022-04-21 at 12 47 23" src="https://drive.google.com/uc?export=view&id=1SppkW9ZSMBXYRNswXQA47yH29oEfXVYC"/>
+<img width="500" alt="Screenshot 2022-04-21 at 12 47 23" src="https://drive.google.com/uc?export=view&id=1SppkW9ZSMBXYRNswXQA47yH29oEfXVYC"/>
 
 
 
