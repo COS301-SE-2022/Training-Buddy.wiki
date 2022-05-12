@@ -24,9 +24,7 @@ These goals outline our project's scope which will be worked towards using the A
 
 # Class Diagram:
 
-<img width="500" alt="Screenshot 2022-04-21 at 12 47 23" src="https://drive.google.com/uc?export=view&id=1SppkW9ZSMBXYRNswXQA47yH29oEfXVYC"/>
-
-
+<img width="800" alt="Screenshot 2022-04-21 at 12 47 23" src="https://drive.google.com/uc?export=view&id=1SppkW9ZSMBXYRNswXQA47yH29oEfXVYC"/>
 
 # User Characteristics:
 
@@ -46,7 +44,7 @@ Users may very well be avid exercise enthusiasts or simply looking for somewhere
 
 ## Use Cases
 
-![](https://drive.google.com/file/d/11wPuHidJii-J8YgYETuhy2uTx87CrnS7/view?usp=sharing)
+<img width="800" alt="Screenshot 2022-04-21 at 12 47 23" src="https://drive.google.com/uc?export=view&id=11wPuHidJii-J8YgYETuhy2uTx87CrnS7"/>
 
 ## Requirements:
 
@@ -106,4 +104,4 @@ Use-Cases
 * UC7 - Invite to workout
 * UC8 - Rate/Review user
 
-![](https://drive.google.com/file/d/17S1Fxo44ty0tttQ2aSTkDCXeK5nBh-hf/view?usp=sharing)
+<img width="800" alt="Screenshot 2022-04-21 at 12 47 23" src="https://drive.google.com/uc?export=view&id=17S1Fxo44ty0tttQ2aSTkDCXeK5nBh-hf"/>
