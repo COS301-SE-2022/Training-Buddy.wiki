@@ -96,4 +96,6 @@
 | cheduleWorkout() : should allow user scheduleWorkout ||
 | getScheduledWorkouts() : should allow user to get schedule workouts ||
 | createActivityStatistic() : should return false ||
+
+# Running The Tests
    
