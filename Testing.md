@@ -71,5 +71,7 @@
 #### [The function above is an integration test of the find all module which uses the userEntity module to get all users by location]
 #### Please not that we only ran one module test for illustration and documentation purposes
 
+# Failing Integration Test
+
 
    
