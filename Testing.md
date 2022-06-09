@@ -3,5 +3,7 @@
 
 #### The overall code coverage of the system was set up and implemented using Codecov which can be seen on the Training-Buddy system repository.
 
+#### This page provides a comprehensive outline of how the tests were carried out. 
+
 
 
