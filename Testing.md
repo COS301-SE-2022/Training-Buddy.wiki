@@ -23,7 +23,7 @@
 ![Screenshot (24)](https://user-images.githubusercontent.com/100704268/172932139-dd9c7331-510e-48d5-9ac4-a750d9d86b9a.png)
 
 #### [The function above is a unit test of the signup function without its mock implementation. It tests to see if the function is able to create and return a user entity]
-#### Please not that we only ran one module test for illustration and documentation purposes
+#### Please note that we only ran one module test for illustration and documentation purposes
 
 # Failing Test
 
@@ -36,7 +36,7 @@
 
 <hr>
 
-| Modules Tested | Modules Yet To Be Tested 
+| Modules Unit Tested | Modules Yet To Be Unit Tested 
 |---| --- |
 | findAll() : should return an array of user enitities [email] | sendRequest() : should allow user to send a request |
 | activityStat() : should return an error from activityStat | reject() : should allow user to reject buddy request |
@@ -69,9 +69,31 @@
 ![integrationtest](https://user-images.githubusercontent.com/100704268/172955752-d3c496a8-e4b5-4f10-9763-f5d4a1932eaa.png)
 
 #### [The function above is an integration test of the find all module which uses the userEntity module to get all users by location]
-#### Please not that we only ran one module test for illustration and documentation purposes
+#### Please note that we only ran one module test for illustration and documentation purposes
 
 # Failing Integration Test
 
+![fail](https://user-images.githubusercontent.com/100704268/172959173-15286de8-ea14-478d-b3bd-f80fee4854e6.png)
 
+<hr>
+
+| Modules Integration Tested | Modules Yet To Be Integration Tested 
+|---| --- |
+| createUser() : should allow user to create profile |  createActivityStatistic() : should allow user to create activity statistic |
+| login() : should allow user to login |  getAllActivityStatistics() : should get users all activity statistic |
+| userConfig() : should configure a users profile | accept() : should allow user to accept a buddy request |
+| updateCellNumber() : should allow user to update cellNumber | getIncoming() : should return array of incomming buddy requests |
+| updateDistance() : should allow user to update distance | getOutGoing() : getOutgoing() : should return array of outgoing buddy requests |
+| updateEmail() : should allow user to update email | getScheduleWorkout() : should get users scheduled workouts |
+| updateLocation() : should allow the user to update location | sendRequest() : should allow user to send a request |
+| updateUserName() : should allow user to update location ||
+| updateUserSurname() : should allow user to update surname ||
+| logActivity() : should allow users to create activity logs ||
+| getLogs() : should return user logs ||
+| makeConnectionRequest() : should allow user to make connection request ||
+| getConnection() : should get users connections ||
+| deleteConnection() : should delete users connections ||
+| cheduleWorkout() : should allow user scheduleWorkout ||
+| getScheduledWorkouts() : should allow user to get schedule workouts ||
+| createActivityStatistic() : should return false ||
    
