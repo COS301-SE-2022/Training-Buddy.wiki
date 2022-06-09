@@ -11,7 +11,7 @@
 [Funct]
 | Method  | Test   |
 |---|---|
-| ![Screenshot (21)](https://user-images.githubusercontent.com/100704268/172917480-43f7a0a6-a68a-4e8c-a816-dc7cada7b802.png)|    |
+| ![Screenshot (21)](https://user-images.githubusercontent.com/100704268/172917480-43f7a0a6-a68a-4e8c-a816-dc7cada7b802.png)|![Screenshot (22)](https://user-images.githubusercontent.com/100704268/172918913-c1b6f3f7-879b-4876-ae11-ebf76a437c97.png)|
 |   |   |
 |   |   |
 |   |   |
