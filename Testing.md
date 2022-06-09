@@ -36,14 +36,15 @@
 
 <hr>
 
-| Other Modules that were tested |
-|---|
-| findAll() : should return an array of user enitities [email] |
-| activityStat() : should return an error from activityStat |
-| fetchUserStat () : should return user statistics |
-| updateProfile() : should return error message from updateProfile |
-| activityLog() : should return from activity log |
-| activitySchedule() : should return from users activity schedule |
+| Modules Tested | Modules Yet To Be Tested 
+|---| --- |
+| findAll() : should return an array of user enitities [email] | sendRequest() : should allow user to send a request |
+| activityStat() : should return an error from activityStat | reject() : should allow user to reject buddy request |
+| fetchUserStat () : should return user statistics | accept() : should allow user to accept a buddy request |
+| updateProfile() : should return error message from updateProfile | getIncoming() : should return array of incomming buddy requests |
+| activityLog() : should return from activity log | getOutGoing() : getOutgoing() : should return array of outgoing buddy requests |
+| activitySchedule() : should return from users activity schedule | getScheduleWorkout() : should get users scheduled workouts |
+|| getLogs() : should get users activity logs |
 
 <hr>
 
@@ -51,5 +52,24 @@
 #### > Path to test specification
 
 ![Screenshot (25)](https://user-images.githubusercontent.com/100704268/172942445-fe774182-f756-4dd1-9b6d-8fc8aee1c618.png)
+
+# Passing Test 
+| Method  | Test   |
+|---|---|
+|![function](https://user-images.githubusercontent.com/100704268/172950475-ab76e06e-fd89-4359-a7ca-77bcf84fd3bc.png)| ![test](https://user-images.githubusercontent.com/100704268/172950206-ab7c80b3-92fc-41f9-99f5-68426236ba55.png)|
+
+#### [The method finds all users by location, which means it will need to use the userEntity module]
+
+## Importing userEntity for Integration testing
+
+![testMock](https://user-images.githubusercontent.com/100704268/172951817-f1f00fcf-334e-42e2-9534-bc9402acb4a5.png)
+
+# Passing Integration Test
+
+![integrationtest](https://user-images.githubusercontent.com/100704268/172955752-d3c496a8-e4b5-4f10-9763-f5d4a1932eaa.png)
+
+#### [The function above is an integration test of the find all module which uses the userEntity module to get all users by location]
+#### Please not that we only ran one module test for illustration and documentation purposes
+
 
    
