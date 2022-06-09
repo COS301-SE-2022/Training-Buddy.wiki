@@ -34,15 +34,22 @@
 # Failing Test Result
 ![Screenshot (5)](https://user-images.githubusercontent.com/100704268/172937493-a0212a1b-a7f3-4cbf-b634-0ec6852a1e7f.png)
 
+<hr>
 
 | Other Modules that were tested |
 |---|
-| findAll() |
-| activityStat() |
-| fetchUserStat () |
-| updateProfile() |
-| activityLog() |
-| activitySchedule() |
+| findAll() : should return an array of user enitities [email] |
+| activityStat() : should return an error from activityStat |
+| fetchUserStat () : should return user statistics |
+| updateProfile() : should return error message from updateProfile |
+| activityLog() : should return from activity log |
+| activitySchedule() : should return from users activity schedule |
 
+<hr>
+
+# Repository Layer
+#### > Path to test specification
+
+![Screenshot (25)](https://user-images.githubusercontent.com/100704268/172942445-fe774182-f756-4dd1-9b6d-8fc8aee1c618.png)
 
    
