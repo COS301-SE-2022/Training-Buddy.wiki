@@ -37,10 +37,12 @@
 
 | Other Modules that were tested |
 |---|
-||
-||
-||
-
+| findAll() |
+| activityStat() |
+| fetchUserStat () |
+| updateProfile() |
+| activityLog() |
+| activitySchedule() |
 
 
    
