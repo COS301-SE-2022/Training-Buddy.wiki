@@ -112,7 +112,7 @@ https://user-images.githubusercontent.com/100704268/172966849-566c4b51-216c-4abd
 
 ![2022-06-10 02-25-23](https://user-images.githubusercontent.com/100704268/172966901-7d94c5c8-0bad-4897-9c44-8edb502ec978.gif)
 
-# Test Coverage
+# Automated Tests 
 
 
 
