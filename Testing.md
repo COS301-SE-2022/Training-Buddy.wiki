@@ -131,8 +131,9 @@ https://user-images.githubusercontent.com/100704268/172966849-566c4b51-216c-4abd
 [Training-Buddy Code Coverage Link](https://app.codecov.io/gh/COS301-SE-2022/Training-Buddy)
 #### Codecov manages and monitors all the files in the Training-Buddy repository and measures the test coverage of all the files that are both in the backend and frontend of the system.
 
+![coverage](https://user-images.githubusercontent.com/100704268/172972127-490a36d9-a4b9-41bc-a77d-be570e881bda.png)
 
-
+# Deployment - Netflify
 
 
 
