@@ -113,7 +113,15 @@ https://user-images.githubusercontent.com/100704268/172966849-566c4b51-216c-4abd
 ![2022-06-10 02-25-23](https://user-images.githubusercontent.com/100704268/172966901-7d94c5c8-0bad-4897-9c44-8edb502ec978.gif)
 
 # Automated Tests 
+### Automated tests were set up in the repository using GitHub actions workflows. 
+### The tests 
+#### - CI/CD : Which is continuous integration and continuous delivery (CI/CD) setup that allows the Training-Buddy repository to automate its build, test - both unit and integration as well as linting to the pipeline.
 
+#### - Code Coverage : Codecov was used to measure the test coverage of the Training-Buddy repository. Codecov provides highly integrated tools to group, merge, archive and compare coverage reports
+
+#### - Deployment : Netlify was used to automate deployment to the pipeline, it is a platform for building and deploying/hosting websites
+
+# CI/CD
 
 
 
