@@ -117,12 +117,19 @@ https://user-images.githubusercontent.com/100704268/172966849-566c4b51-216c-4abd
 ### The tests 
 #### - CI/CD : Which is continuous integration and continuous delivery (CI/CD) setup that allows the Training-Buddy repository to automate its build, test - both unit and integration as well as linting to the pipeline.
 
-#### - Code Coverage : Codecov was used to measure the test coverage of the Training-Buddy repository. Codecov provides highly integrated tools to group, merge, archive and compare coverage reports
+#### - Code Coverage : Codecov is used to measure the test coverage of the Training-Buddy repository. Codecov provides highly integrated tools to group, merge, archive and compare coverage reports
 
-#### - Deployment : Netlify was used to automate deployment to the pipeline, it is a platform for building and deploying/hosting websites
+#### - Deployment : Netlify is used to automate deployment to the pipeline, it is a platform for building and deploying/hosting websites
 
 # CI/CD
+#### The CI/CD automated tests were configured to perform integration test, unit and lint tests, furthermore, the tests also performed auto building to endure that quality code gets merged into develop. Meta tests to the PR are also performed to ensure that the Derived team abide to the correct and consistent PR standards. 
 
+
+![cicd](https://user-images.githubusercontent.com/100704268/172971033-2690b2d4-9d8e-47b0-86c4-785227a055a1.png)
+
+# Test Coverage - Codecov
+[Training-Buddy Code Coverage](https://app.codecov.io/gh/COS301-SE-2022/Training-Buddy)
+#### Codecov manages and monitors all the files in the Training-Buddy repository and measures the test coverage of all the files that are both in the backend and frontend of the system.
 
 
 
