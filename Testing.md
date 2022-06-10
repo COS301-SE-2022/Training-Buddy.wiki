@@ -144,4 +144,4 @@
 
 #### - Example of Testing Management was PR [186](https://github.com/COS301-SE-2022/Training-Buddy/pull/186)
 #### - Similar Test documentation and management can be found by clicking on the link below
-[Test Documentation and Management Link](https://drive.google.com/drive/u/0/folders/1CjvJLCue6vM3AKp8N0lwD5_t1aOfeQ6h)
+[Test Documentation and Management Link](https://drive.google.com/drive/folders/1CjvJLCue6vM3AKp8N0lwD5_t1aOfeQ6h?usp=sharing)
