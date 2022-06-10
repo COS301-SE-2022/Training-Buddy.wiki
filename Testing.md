@@ -100,14 +100,15 @@
 # Running The Tests
 ## Unit Test
 
-https://user-images.githubusercontent.com/100704268/172965912-ff7afe81-4460-4b30-b62c-e369cd2cef58.mp4
+[Link To Unit Test Video](https://user-images.githubusercontent.com/100704268/172965912-ff7afe81-4460-4b30-b62c-e369cd2cef58.mp4)
+
 
 ![2022-06-10 02-07-58](https://user-images.githubusercontent.com/100704268/172966218-d8069d1a-8343-4e97-a9a1-caaf5aeeb1c8.gif)
 
 
 ## Integration Test
 
-https://user-images.githubusercontent.com/100704268/172966849-566c4b51-216c-4abd-af91-7a9b746e548e.mp4
+[Link To Integration Test Video](https://user-images.githubusercontent.com/100704268/172966849-566c4b51-216c-4abd-af91-7a9b746e548e.mp4)
 
 
 ![2022-06-10 02-25-23](https://user-images.githubusercontent.com/100704268/172966901-7d94c5c8-0bad-4897-9c44-8edb502ec978.gif)
@@ -122,7 +123,7 @@ https://user-images.githubusercontent.com/100704268/172966849-566c4b51-216c-4abd
 #### - Deployment : Netlify is used to automate deployment to the pipeline, it is a platform for building and deploying/hosting websites
 
 # CI/CD
-#### The CI/CD automated tests were configured to perform integration test, unit and lint tests, furthermore, the tests also performed auto building to endure that quality code gets merged into develop. Meta tests to the PR are also performed to ensure that the Derived team abide to the correct and consistent PR standards. 
+#### The CI/CD automated tests were configured to perform integration, unit and lint tests, furthermore, the tests also performed auto building to ensure that quality code gets merged into develop without affecting the pipeline. Meta tests to the PR are also performed to ensure that the Derived team abide to the correct and consistent PR standards. 
 
 
 ![cicd](https://user-images.githubusercontent.com/100704268/172971033-2690b2d4-9d8e-47b0-86c4-785227a055a1.png)
@@ -134,6 +135,9 @@ https://user-images.githubusercontent.com/100704268/172966849-566c4b51-216c-4abd
 ![coverage](https://user-images.githubusercontent.com/100704268/172972127-490a36d9-a4b9-41bc-a77d-be570e881bda.png)
 
 # Deployment - Netflify
+# Netlify provides hosting for the Training-Buddy system as the source files are stored in the version control system Git
+
+![Netlify](https://user-images.githubusercontent.com/100704268/172972441-321ff917-d3e6-4b7c-a700-5643c32e21f6.png)
 
 
 
