@@ -135,7 +135,7 @@
 ![coverage](https://user-images.githubusercontent.com/100704268/172972127-490a36d9-a4b9-41bc-a77d-be570e881bda.png)
 
 # Deployment - Netflify
-# Netlify provides hosting for the Training-Buddy system as the source files are stored in the version control system Git
+#### Netlify provides hosting for the Training-Buddy system as the source files are stored in the version control system Git
 
 ![Netlify](https://user-images.githubusercontent.com/100704268/172972441-321ff917-d3e6-4b7c-a700-5643c32e21f6.png)
 
