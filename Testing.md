@@ -128,8 +128,10 @@ https://user-images.githubusercontent.com/100704268/172966849-566c4b51-216c-4abd
 ![cicd](https://user-images.githubusercontent.com/100704268/172971033-2690b2d4-9d8e-47b0-86c4-785227a055a1.png)
 
 # Test Coverage - Codecov
-[Training-Buddy Code Coverage](https://app.codecov.io/gh/COS301-SE-2022/Training-Buddy)
+[Training-Buddy Code Coverage Link](https://app.codecov.io/gh/COS301-SE-2022/Training-Buddy)
 #### Codecov manages and monitors all the files in the Training-Buddy repository and measures the test coverage of all the files that are both in the backend and frontend of the system.
+
+
 
 
 
